@@ -1,0 +1,10 @@
+C:\Users\vinicius.mreis4\source\repos\UC11_Jogo_da_Memoria\UC11_Jogo_da_Memoria\bin\Debug\UC11_Jogo_da_Memoria.exe.config
+C:\Users\vinicius.mreis4\source\repos\UC11_Jogo_da_Memoria\UC11_Jogo_da_Memoria\bin\Debug\UC11_Jogo_da_Memoria.exe
+C:\Users\vinicius.mreis4\source\repos\UC11_Jogo_da_Memoria\UC11_Jogo_da_Memoria\bin\Debug\UC11_Jogo_da_Memoria.pdb
+C:\Users\vinicius.mreis4\source\repos\UC11_Jogo_da_Memoria\UC11_Jogo_da_Memoria\obj\Debug\UC11_Jogo_da_Memoria.csproj.AssemblyReference.cache
+C:\Users\vinicius.mreis4\source\repos\UC11_Jogo_da_Memoria\UC11_Jogo_da_Memoria\obj\Debug\UC11_Jogo_da_Memoria.Form1.resources
+C:\Users\vinicius.mreis4\source\repos\UC11_Jogo_da_Memoria\UC11_Jogo_da_Memoria\obj\Debug\UC11_Jogo_da_Memoria.Properties.Resources.resources
+C:\Users\vinicius.mreis4\source\repos\UC11_Jogo_da_Memoria\UC11_Jogo_da_Memoria\obj\Debug\UC11_Jogo_da_Memoria.csproj.GenerateResource.cache
+C:\Users\vinicius.mreis4\source\repos\UC11_Jogo_da_Memoria\UC11_Jogo_da_Memoria\obj\Debug\UC11_Jogo_da_Memoria.csproj.CoreCompileInputs.cache
+C:\Users\vinicius.mreis4\source\repos\UC11_Jogo_da_Memoria\UC11_Jogo_da_Memoria\obj\Debug\UC11_Jogo_da_Memoria.exe
+C:\Users\vinicius.mreis4\source\repos\UC11_Jogo_da_Memoria\UC11_Jogo_da_Memoria\obj\Debug\UC11_Jogo_da_Memoria.pdb
